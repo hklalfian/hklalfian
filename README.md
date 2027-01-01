@@ -1,51 +1,53 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Haikal Alfian, Full-Stack Developer and Visual Designer">
+<img src="./assets/hero.svg" width="100%" alt="Haikal Alfian — Full-Stack Developer and Visual Designer">
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40hklalfian-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hklalfian)
-![Malaysia](https://img.shields.io/badge/Base-Malaysia-334155?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Profile Views](https://komarev.com/ghpvc/?username=hklalfian&style=for-the-badge&color=7C3AED&label=VISITORS)
-
-</div>
-
-## 🛰️ Mission brief
-
-I’m a **Full-Stack Developer and Graphics Designer** turning ideas into fast, polished, and memorable digital experiences. My work combines visual identity, responsive interfaces, dashboards, and interactive 3D.
-
-```ts
-const haikal = {
-  design: ["visual identity", "responsive interfaces"],
-  code: ["TypeScript", "Next.js", "Vite", "Node.js"],
-  interaction: ["Three.js", "dashboards"],
-  result: "experiences people remember",
-};
-```
-
-## 🪐 Selected worlds
-
-<div align="center">
-
-<a href="https://coffehubrtn.vercel.app/"><img src="./assets/coffehub-web.svg" width="49%" alt="CoffeHub Web"></a>
-<a href="https://coffehubdesign.vercel.app"><img src="./assets/coffehub-3d.svg" width="49%" alt="CoffeHub 3D"></a>
-<a href="https://rumoh.vercel.app"><img src="./assets/rumoh.svg" width="49%" alt="R.U.M.O.H"></a>
-<a href="https://damai-kantin.vercel.app"><img src="./assets/damai-kantin.svg" width="49%" alt="Damai Kantin"></a>
-<a href="https://apexa-website.vercel.app"><img src="./assets/apexa.svg" width="49%" alt="Apexa Website"></a>
+[![Instagram](https://img.shields.io/badge/Instagram-%40hklalfian-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/hklalfian)
+![Malaysia](https://img.shields.io/badge/Based%20in-Malaysia-334155?style=flat-square&logo=googlemaps&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=hklalfian&style=flat-square&color=1D4ED8&label=PROFILE+VIEWS)
 
 </div>
 
-## ⚙️ Engine room
+## Profile
+
+**Full-Stack Developer and Visual Designer** building considered digital products, distinctive interfaces, and interactive 3D experiences.
+
+My work combines frontend engineering, practical system design, and visual craft—turning complex requirements into clear, reliable, and memorable experiences.
+
+## Selected work
+
+| Project | Discipline | Technology | |
+| :--- | :--- | :--- | :--- |
+| [**CoffeHub Web**](https://github.com/hklalfian/coffehubweb) | Digital retail experience | Vite, JavaScript, CSS | [Live](https://coffehubrtn.vercel.app/) |
+| [**CoffeHub 3D**](https://github.com/hklalfian/coffehubdesign) | Interactive 3D visualization | Three.js, Vite, JavaScript | [Live](https://coffehubdesign.vercel.app) |
+| [**R.U.M.O.H**](https://github.com/hklalfian/R.U.M.O.H) | Property platform | Next.js, TypeScript | [Live](https://rumoh.vercel.app) |
+| [**Damai Kantin**](https://github.com/hklalfian/damaikantin) | Operations dashboard | Next.js, TypeScript | [Live](https://damai-kantin.vercel.app) |
+| [**Apexa**](https://github.com/hklalfian/apexa-website) | Company website | Next.js, TypeScript | [Live](https://apexa-website.vercel.app) |
+
+## Core stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,vite,threejs,html,css,nodejs,figma,vercel&perline=5" alt="TypeScript, JavaScript, Next.js, Vite, Three.js, HTML, CSS, Node.js, Figma, Vercel">
+  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,vite,threejs,html,css,nodejs,figma,vercel&perline=10" alt="Technology stack">
 </div>
 
-## 📡 Telemetry
+## Engineering focus
+
+- Responsive, accessible interfaces with strong visual hierarchy
+- Practical dashboards and operational tools
+- Interactive 3D visualization and spatial presentation
+- End-to-end frontend implementation from concept to deployment
+
+## Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hklalfian&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Orbit" width="100%" alt="Contribution graph">
+  <img src="https://github-readme-stats.vercel.app/api?username=hklalfian&show_icons=true&hide_border=true&theme=transparent&title_color=1D4ED8&text_color=334155&icon_color=1D4ED8&include_all_commits=true&rank_icon=github" height="170" alt="GitHub statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hklalfian&layout=compact&hide_border=true&theme=transparent&title_color=1D4ED8&text_color=334155&langs_count=8" height="170" alt="Most used languages">
+</div>
 
-### 🤝 Let’s build something memorable
+<div align="center">
 
-[![Follow my work](https://img.shields.io/badge/Follow%20my%20work-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hklalfian)
+**Available for ambitious web, product, and digital experience projects.**
+
+[![Instagram](https://img.shields.io/badge/Start%20a%20conversation-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/hklalfian)
 
 </div>
