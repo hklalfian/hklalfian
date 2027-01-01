@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08111F"/><stop offset="1" stop-color="#111C2E"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38BDF8"/><stop offset=".5" stop-color="#818CF8"/><stop offset="1" stop-color="#C084FC"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#38BDF8" stop-opacity=".25"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="1010" cy="60" r="260" fill="url(#glow)"/>
+  <g opacity=".12" stroke="#94A3B8"><path d="M720 0v360M790 0v360M860 0v360M930 0v360M1000 0v360M1070 0v360M1140 0v360"/><path d="M700 70h500M700 140h500M700 210h500M700 280h500M700 350h500"/></g>
+  <g transform="translate(900 178)">
+    <rect x="-68" y="-68" width="136" height="136" rx="34" fill="#0F172A" stroke="url(#accent)" stroke-width="3" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="72" fill="none" stroke="#38BDF8" stroke-opacity=".22" stroke-width="18"/>
+    <text x="0" y="18" text-anchor="middle" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="82" font-weight="800">HA</text>
+  </g>
+  <text x="72" y="112" fill="#94A3B8" font-family="Arial, sans-serif" font-size="20" letter-spacing="6">GRAPHICS • CODE • EXPERIENCE</text>
+  <text x="72" y="190" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="74" font-weight="800">Haikal Alfian</text>
+  <rect x="72" y="218" width="610" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="72" y="264" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="25">Full-Stack Developer &amp; Visual Designer</text>
+  <text x="72" y="302" fill="#94A3B8" font-family="Arial, sans-serif" font-size="18">Malaysia  •  Building useful, expressive digital products</text>
+</svg>
