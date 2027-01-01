@@ -63,7 +63,11 @@ DESIGN  +  CODE  +  INTERACTION  =  EXPERIENCES PEOPLE REMEMBER
   <img src="https://skillicons.dev/icons?i=ts,js,nextjs,vite,threejs,html,css,nodejs,figma,vercel&perline=10" alt="Technology toolbox">
 </div>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="32" /> GitHub pulse
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Trophy.png" width="32" /> GitHub trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=hklalfian&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8&rank=SECRET,SSS,SS,S,AAA,AA,A&row=1&column=6" width="96%" alt="Haikal's GitHub trophies">
+</div>
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=hklalfian&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&rank_icon=github" alt="Haikal's GitHub stats">
